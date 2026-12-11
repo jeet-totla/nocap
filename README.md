@@ -6,6 +6,8 @@ NoCap is a desktop-style AI app for students with every top model in one place, 
 
 ![NoCap website](assets/site_hero.png)
 
+🎬 **Demo video:** [assets/NoCap-demo.mp4](assets/NoCap-demo.mp4)
+
 ## What's in the demo
 
 - **Working chat** with live models through [Puter.js](https://docs.puter.com/) (no API key needed). If live models can't be reached, it falls back to scripted demo answers.
